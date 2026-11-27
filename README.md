@@ -1,5 +1,7 @@
 # Thai Voice Q&A Chatbot with LangChain & Ollama
 
+![แบนเนอร์: ไมโครโฟน กล่องข้อความ และเครื่องเล่นแผ่นเสียง พร้อมคลื่นเสียงระหว่างกัน](docs/banner.png)
+
 โปรเจคนี้คือ **Voice-based Chatbot ภาษาไทย** ที่ให้ผู้ใช้พูดคำถาม และระบบจะ
 
 1. แปลงเสียงเป็นข้อความ (Speech-to-Text)
