@@ -71,9 +71,7 @@ You need a microphone, speakers, and an internet connection. Google Speech Recog
 
 3. Put your knowledge file, `text02new.txt`, in the folder where you start the script. The repo does not include it.
 
-4. Fix the module name check. As committed, `voicebot.py` uses `if _name_ == "_main_":` where Python expects `if __name__ == "__main__":`. Python stops with a `NameError` until you change that line.
-
-5. Run the script:
+4. Run the script:
 
    ```bash
    python voicebot.py
@@ -128,6 +126,7 @@ The script also speaks the last line aloud. The answer is illustrative. The real
 ## Project Structure
 
 - `voicebot.py`: the whole script (loading, embeddings, speech input, retrieval chain, speech output).
+- `.gitignore`: Files that Git does not track.
 
 ## Testing & Evaluation
 
@@ -151,7 +150,6 @@ The script has no logging setup. It prints the recognized question to the consol
 
 | Symptom | Fix |
 | --- | --- |
-| `NameError` at the `if _name_ == "_main_":` line | Change it to `if __name__ == "__main__":` (see [Quick Start](#quick-start), step 4). |
 | The script fails at start because it cannot find `text02new.txt` | Put `text02new.txt` in the folder where you start the script. |
 | An error about PyAudio when the microphone opens | Install `pyaudio`. `sr.Microphone` needs it. |
 | An import error for `sentence_transformers` | Run `pip install sentence-transformers`. |
@@ -160,7 +158,6 @@ The script has no logging setup. It prints the recognized question to the consol
 
 ## Known Limitations
 
-- As committed, the script does not run, because of the `_name_` and `_main_` typos (see [Quick Start](#quick-start), step 4).
 - `text02new.txt` is not in the repo.
 - Speech recognition and text-to-speech need an internet connection.
 - A bare `except: pass` wraps recognition, answering, and playback. When speech is not recognized, or when Ollama is not running, the script says nothing and listens again. The same `except` also catches Ctrl+C during those steps. Ctrl+C works while the script listens.
@@ -181,6 +178,6 @@ Portfolio: https://suphanut.pages.dev
 
 ## License & Ownership
 
-This repository has no licence file, so default copyright applies.
+No licence file; all rights reserved by the author.
 
 Maintained by fluke-suphanut.
