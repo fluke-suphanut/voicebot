@@ -46,7 +46,7 @@ class SuppressStdout:
         sys.stderr = self._original_stderr
 
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     # 1) โหลดไฟล์ข้อความภาษาไทย (หรือเอกสารใด ๆ)
     text_file_path = "text02new.txt"
     loader = TextLoader(text_file_path, encoding="utf-8")
