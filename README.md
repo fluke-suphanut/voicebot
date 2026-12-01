@@ -128,7 +128,6 @@ The script also speaks the last line aloud. The answer is illustrative. The real
 ## Project Structure
 
 - `voicebot.py`: the whole script (loading, embeddings, speech input, retrieval chain, speech output).
-- `docs/banner.png`: the banner image (not shown in this README).
 
 ## Testing & Evaluation
 
